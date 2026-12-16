@@ -36,7 +36,7 @@
     "@webgpu/types": "^0.1.72",
     "dependency-cruiser": "^18.2.0",
     "typescript": "^5.9.0",
-    "vite": "^8.2.2",
+    "vite": "^8.4.4",
     "vitest": "^4.1.11",
     "wgsl_reflect": "^1.5.0"
   }
